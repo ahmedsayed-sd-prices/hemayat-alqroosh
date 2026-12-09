@@ -68,7 +68,7 @@ var SRC={
  undp:{t:"UNDP السودان: الحاجة لمهارات التمويل الرقمي",d:"5 نوفمبر 2026",u:"https://www.undp.org/sudan/press-releases/digital-finance-skills-urgently-needed-keep-economic-transactions-going-and-protect-individual-incomes-during-sudans-war-undp",k:"off"}
 };
 var KL={off:["جهة رسمية","p-off"],news:["خبر صحفي","p-news"],own:["نصيحة منّا","p-own"]};
-function pill(k){return '<span class="pill '+KL[k][1]+'">'+KL[k][0]+'</span>'}
+function pill(k){var p=KL[k]||KL.off;return '<span class="pill '+p[1]+'">'+p[0]+'</span>'}
 function srcList(ids){return '<h3>المصادر</h3><ul class="src">'+ids.map(function(i){var s=SRC[i];return '<li>'+pill(s.k)+'<a href="'+s.u+'">'+s.t+'</a> <small>('+s.d+')</small></li>'}).join('')+'</ul>'}
 
 var TOPICS={
