@@ -163,7 +163,7 @@ function topic(){var t=TOPICS[state.topic];return '<button class="back" data-go=
 function prot(){var done=0;PROTECT.forEach(function(p,i){if(state.chk["p"+i])done++});
  return '<h2 style="margin:4px 2px 4px">حماية حسابي</h2><p class="sm" style="margin:0 2px 10px">علّم على اللي عملتو. العلامات محفوظة في تلفونك بس. ('+done+' من '+PROTECT.length+')</p><div class="card" style="padding:4px 14px">'+
  PROTECT.map(function(p,i){return '<label class="chk"><input type="checkbox" data-c="p'+i+'"'+(state.chk["p"+i]?" checked":"")+'><span>'+p[0]+' '+pill(p[1])+'</span></label>'}).join('')+'</div>'+
- '<div class="note">النصايح اللي معلّمة "نصيحة منّا" هي من فهمنا للحماية العامة، ما من مصدر رسمي. باقي النصايح من بنك الخرطوم.</div>'+srcList(["bok25","bok26","undp"])}
+ '<div class="note">النصايح اللي معلّمة "نصيحة منّا" هي من فهمنا للحماية العامة، ما من مصدر رسمي. باقي النصايح من بنك الخرطوم.</div>'+srcList(["bok25","bok26","undp","bokvpn"])}
 function quiz(){var h='<h2 style="margin:4px 2px 4px">فحص رسالة أو مكالمة</h2><p class="sm" style="margin:0 2px 10px">علّم على اللي ينطبق. دا مؤشر بس وما بحل محل تحققك من البنك.</p>';
  h+=QS.map(function(q,i){return '<label class="q"><input type="checkbox" data-q="'+i+'"'+(state.qa[i]?" checked":"")+'><span>'+q[0]+'</span></label>'}).join('');
  var s=0,n=0;QS.forEach(function(q,i){if(state.qa[i]){s+=q[1];n++}});
