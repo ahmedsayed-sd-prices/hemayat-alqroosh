@@ -107,6 +107,18 @@
    "d": "17 ديسمبر 2026",
    "u": "https://alroya.news/86581",
    "k": "news"
+  },
+  "cbosbanks": {
+   "t": "بنك السودان المركزي: البنوك العاملة بالسودان",
+   "d": "بدون تاريخ نشر، فُحصت 19 ديسمبر 2026",
+   "u": "https://cbos.gov.sd/ar/content/%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D8%A9-%D8%A8%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86",
+   "k": "off"
+  },
+  "cbosfin": {
+   "t": "بنك السودان المركزي: شركات التكنولوجيا المالية المرخصة",
+   "d": "بدون تاريخ نشر، فُحصت 19 ديسمبر 2026",
+   "u": "https://cbos.gov.sd/ar/content/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AE%D8%B5%D8%A9",
+   "k": "off"
   }
  },
  "TOPICS": {
@@ -132,7 +144,7 @@
    "ic": "app",
    "t": "تطبيقات وروابط تنزيل مزيّفة",
    "s": "تنزيل بنكك أو تطبيق من خارج المتجر",
-   "b": "<ul><li>نزّل أو حدّث «بنكك» من قوقل بلاي أو آب ستور بس.</li><li>ما تثبّت ملف APK جاك في رسالة، حتى لو قالوا لازم لتحديث بياناتك.</li></ul><div class=\"note\">«حماية القروش» دليل مستقل، ما تطبيق البنك وما بطلب بياناتك.</div><details><summary>تنبيه الشبكة والمصادر</summary><div class=\"note\"><b>تحذير أمني (خبر صحفي، 8 ديسمبر 2026):</b> بنك الخرطوم نبّه عملاء «بنكك» إنو ما يدخلو التطبيق على شبكات Wi-Fi العامة (المقاهي والفنادق والأماكن المفتوحة)، وطلب إيقاف تطبيقات الـVPN قبل تسجيل الدخول، واستخدام شبكة البيت أو بيانات الهاتف الشخصية. وشدّد على إنو التعامل يكون مع الروابط الرسمية فقط.</div><ul class=\"src\"><li><span class=\"pill p-news\">خبر صحفي</span><a href=\"https://www.sudanindependent.com/news/politics/2026/12/08/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%B9%D9%85%D9%84%D8%A7%D8%A1-%D8%A8%D9%86%D9%83%D9%83-%D9%85%D9%86-%D8%AE%D8%B7%D8%B1-%D8%AE%D9%81%D9%8A-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84-%D9%88%D9%8A%D9%86%D8%A8%D9%87-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%80VPN\">السودان المستقل: تحذير بنك الخرطوم لعملاء بنكك بشأن الـVPN وشبكات Wi-Fi العامة</a> <small>(8 ديسمبر 2026)</small></li><li><span class=\"pill p-off\">جهة رسمية</span><a href=\"https://bankofkhartoum.com/sudan/news-detail/bank-of-khartoum-reaffirms-commitment-to-customer-data-security-and-fraud-prevention\">بنك الخرطوم: القنوات الرسمية للتواصل وحماية البيانات</a> <small>(5 يناير 2025)</small></li><li><span class=\"pill p-off\">جهة رسمية</span><a href=\"https://bankofkhartoum.com/sudan/news-detail/stay-protected-from-banking-fraud\">بنك الخرطوم: نصائح الحماية من الاحتيال المصرفي</a> <small>(12 أبريل 2025)</small></li><li><span class=\"pill p-off\">جهة رسمية</span><a href=\"https://bankofkhartoum.com/sudan/security-tips\" rel=\"noopener noreferrer\" target=\"_blank\">بنك الخرطوم: نصائح أمان تطبيق بنكك</a> <small>(بدون تاريخ نشر، فُحصت 17 ديسمبر 2026)</small></li><li><span class=\"pill p-news\">خبر صحفي</span><a href=\"https://alsudanalyoum.net/90631\" rel=\"noopener noreferrer\" target=\"_blank\">السودان اليوم: تحذير من ملفات وروابط تحديث البيانات المزيفة</a> <small>(17 ديسمبر 2026)</small></li></ul></details>"
+   "b": "<ul><li>نزّل أو حدّث «بنكك» من قوقل بلاي أو آب ستور بس.</li><li>ما تثبّت ملف APK جاك في رسالة، حتى لو قالوا لازم لتحديث بياناتك.</li><li>قبل ما تودع أو تحوّل قروش بتطبيق جديد، اتأكد من الجهة في <a href=\"https://cbos.gov.sd/ar/content/%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D8%A9-%D8%A8%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86\" rel=\"noopener noreferrer\" target=\"_blank\">قائمة البنوك</a> أو <a href=\"https://cbos.gov.sd/ar/content/%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AE%D8%B5%D8%A9\" rel=\"noopener noreferrer\" target=\"_blank\">قائمة الشركات المرخصة</a> عند بنك السودان المركزي. لو الاسم ما واضح، اسأل المركزي قبل ما تدفع.</li></ul><div class=\"note\">«حماية القروش» دليل مستقل، ما تطبيق البنك وما بطلب بياناتك.</div><details><summary>تنبيه الشبكة والمصادر</summary><div class=\"note\"><b>خبر صحفي (8 ديسمبر 2026):</b> استخدم بيانات تلفونك أو شبكة البيت بدل الواي فاي العام، وأوقف الـVPN قبل الدخول لبنكك، بحسب التنبيه المنقول.</div><ul class=\"src\"><li><span class=\"pill p-news\">خبر صحفي</span><a href=\"https://www.sudanindependent.com/news/politics/2026/12/08/%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%B9%D9%85%D9%84%D8%A7%D8%A1-%D8%A8%D9%86%D9%83%D9%83-%D9%85%D9%86-%D8%AE%D8%B7%D8%B1-%D8%AE%D9%81%D9%8A-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84-%D9%88%D9%8A%D9%86%D8%A8%D9%87-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%80VPN\">السودان المستقل: تحذير بنك الخرطوم لعملاء بنكك بشأن الـVPN وشبكات Wi-Fi العامة</a> <small>(8 ديسمبر 2026)</small></li><li><span class=\"pill p-off\">جهة رسمية</span><a href=\"https://bankofkhartoum.com/sudan/news-detail/bank-of-khartoum-reaffirms-commitment-to-customer-data-security-and-fraud-prevention\">بنك الخرطوم: القنوات الرسمية للتواصل وحماية البيانات</a> <small>(5 يناير 2025)</small></li><li><span class=\"pill p-off\">جهة رسمية</span><a href=\"https://bankofkhartoum.com/sudan/news-detail/stay-protected-from-banking-fraud\">بنك الخرطوم: نصائح الحماية من الاحتيال المصرفي</a> <small>(12 أبريل 2025)</small></li><li><span class=\"pill p-off\">جهة رسمية</span><a href=\"https://bankofkhartoum.com/sudan/security-tips\" rel=\"noopener noreferrer\" target=\"_blank\">بنك الخرطوم: نصائح أمان تطبيق بنكك</a> <small>(بدون تاريخ نشر، فُحصت 17 ديسمبر 2026)</small></li><li><span class=\"pill p-news\">خبر صحفي</span><a href=\"https://alsudanalyoum.net/90631\" rel=\"noopener noreferrer\" target=\"_blank\">السودان اليوم: تحذير من ملفات وروابط تحديث البيانات المزيفة</a> <small>(17 ديسمبر 2026)</small></li></ul></details>"
   },
   "hack": {
    "ic": "warn",
@@ -234,7 +246,7 @@
    2
   ]
  ],
- "CHECKED": "18 ديسمبر 2026",
+ "CHECKED": "19 ديسمبر 2026",
  "BOKCALL": "+249187040600",
- "version": 19
+ "version": 20
 }
